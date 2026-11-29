@@ -48,8 +48,8 @@
             "verification"
           ],
           "live": "https://bmmmm.github.io/comparereleaseii/demo/",
-          "pushed_at": "2026-11-26T22:01:19Z",
-          "updated": "2026-11-26"
+          "pushed_at": "2026-11-28T22:01:17Z",
+          "updated": "2026-11-28"
         },
         {
           "repo": "claudii",
@@ -325,7 +325,7 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-11-28T00:43:23Z",
+          "pushed_at": "2026-11-28T22:58:31Z",
           "updated": "2026-11-28"
         },
         {
@@ -412,6 +412,26 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
+          "repo": "xExtension-ExitReaderView",
+          "name": "ExitReaderView",
+          "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
+          "blurb": "a floating button to leave the reading view in one click.",
+          "detail": "Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 1,
+          "topics": [
+            "freshrss",
+            "freshrss-extension",
+            "php",
+            "rss-reader"
+          ],
+          "live": null,
+          "pushed_at": "2026-11-28T22:01:36Z",
+          "updated": "2026-11-28"
+        },
+        {
           "repo": "xExtension-ShareViaQRCode",
           "name": "ShareViaQRCode",
           "url": "https://github.com/bmmmm/xExtension-ShareViaQRCode",
@@ -475,26 +495,6 @@
           "live": null,
           "pushed_at": "2026-11-27T09:10:37Z",
           "updated": "2026-11-27"
-        },
-        {
-          "repo": "xExtension-ExitReaderView",
-          "name": "ExitReaderView",
-          "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
-          "blurb": "a floating button to leave the reading view in one click.",
-          "detail": "Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 1,
-          "topics": [
-            "freshrss",
-            "freshrss-extension",
-            "php",
-            "rss-reader"
-          ],
-          "live": null,
-          "pushed_at": "2026-11-26T22:01:37Z",
-          "updated": "2026-11-26"
         }
       ]
     }
