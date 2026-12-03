@@ -10,7 +10,7 @@ Newest first — this page is generated, so the order follows the code.
 
 Live ASCII water levels for German rivers, straight from PEGELONLINE, with an optional aircraft overlay fed by your own ADS-B receiver. A dashboard that fits in an 80×24 terminal and still tells you whether the river is rising.
 
-<sub>last pushed 2026-12-01</sub>
+<sub>last pushed 2026-12-02</sub>
 
 ## [KeebLock](https://github.com/bmmmm/KeebLock)
 
@@ -18,7 +18,7 @@ Live ASCII water levels for German rivers, straight from PEGELONLINE, with an op
 
 Locks the keyboard while you wipe it down, with animations worth watching for the thirty seconds it takes.
 
-<sub>last pushed 2026-12-01</sub>
+<sub>last pushed 2026-12-02</sub>
 
 ## [git-times-live](https://github.com/bmmmm/git-times-live)
 
@@ -26,7 +26,7 @@ Locks the keyboard while you wipe it down, with animations worth watching for th
 
 A standalone live broadcast TV channel for your git activity, generated from git-times. Exactly as useful as it sounds, and it runs.
 
-<sub>last pushed 2026-11-30</sub>
+<sub>last pushed 2026-12-02</sub>
 
 ## [epcii](https://github.com/bmmmm/epcii)
 

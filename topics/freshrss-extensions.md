@@ -10,7 +10,7 @@ Newest first — this page is generated, so the order follows the code.
 
 Shows a large QR code for the current article, so a phone can pick the link straight off the screen — no sharing service in between.
 
-<sub>last pushed 2026-12-01</sub>
+<sub>last pushed 2026-12-02</sub>
 
 ## [NoteDrop](https://github.com/bmmmm/xExtension-NoteDrop)
 
@@ -18,7 +18,7 @@ Shows a large QR code for the current article, so a phone can pick the link stra
 
 Drop notes and links from one device and copy them on another with one click — the gap between reading on the phone and acting on the laptop, closed without a chat message to yourself.
 
-<sub>last pushed 2026-12-01</sub>
+<sub>last pushed 2026-12-02</sub>
 
 ## [ExitReaderView](https://github.com/bmmmm/xExtension-ExitReaderView)
 
