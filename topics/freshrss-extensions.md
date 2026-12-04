@@ -4,6 +4,14 @@ Four small extensions for the reader I actually use every day. Each one exists b
 
 Newest first — this page is generated, so the order follows the code.
 
+## [ClickHistory](https://github.com/bmmmm/xExtension-ClickHistory)
+
+`PHP`
+
+Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns "I read something about this last month" into a searchable list.
+
+<sub>last pushed 2026-12-03</sub>
+
 ## [ShareViaQRCode](https://github.com/bmmmm/xExtension-ShareViaQRCode)
 
 `JavaScript`
@@ -27,14 +35,6 @@ Drop notes and links from one device and copy them on another with one click —
 Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.
 
 <sub>last pushed 2026-11-28</sub>
-
-## [ClickHistory](https://github.com/bmmmm/xExtension-ClickHistory)
-
-`PHP`
-
-Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns "I read something about this last month" into a searchable list.
-
-<sub>last pushed 2026-11-27</sub>
 
 ---
 
