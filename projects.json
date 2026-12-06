@@ -325,7 +325,7 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-05T00:12:45Z",
+          "pushed_at": "2026-12-05T23:29:48Z",
           "updated": "2026-12-05"
         },
         {
@@ -412,27 +412,6 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
-          "repo": "xExtension-ClickHistory",
-          "name": "ClickHistory",
-          "url": "https://github.com/bmmmm/xExtension-ClickHistory",
-          "blurb": "keeps a history of the article links you actually opened.",
-          "detail": "Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns \"I read something about this last month\" into a searchable list.",
-          "install": null,
-          "links": [],
-          "language": "PHP",
-          "stars": 1,
-          "topics": [
-            "freshrss",
-            "freshrss-extension",
-            "php",
-            "reading-history",
-            "rss"
-          ],
-          "live": null,
-          "pushed_at": "2026-12-04T09:12:35Z",
-          "updated": "2026-12-04"
-        },
-        {
           "repo": "xExtension-ShareViaQRCode",
           "name": "ShareViaQRCode",
           "url": "https://github.com/bmmmm/xExtension-ShareViaQRCode",
@@ -453,8 +432,8 @@
             "self-hosted"
           ],
           "live": null,
-          "pushed_at": "2026-12-02T00:05:45Z",
-          "updated": "2026-12-02"
+          "pushed_at": "2026-12-05T22:01:54Z",
+          "updated": "2026-12-05"
         },
         {
           "repo": "xExtension-NoteDrop",
@@ -473,8 +452,29 @@
             "notes"
           ],
           "live": null,
-          "pushed_at": "2026-12-02T00:05:40Z",
-          "updated": "2026-12-02"
+          "pushed_at": "2026-12-05T22:01:48Z",
+          "updated": "2026-12-05"
+        },
+        {
+          "repo": "xExtension-ClickHistory",
+          "name": "ClickHistory",
+          "url": "https://github.com/bmmmm/xExtension-ClickHistory",
+          "blurb": "keeps a history of the article links you actually opened.",
+          "detail": "Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns \"I read something about this last month\" into a searchable list.",
+          "install": null,
+          "links": [],
+          "language": "PHP",
+          "stars": 1,
+          "topics": [
+            "freshrss",
+            "freshrss-extension",
+            "php",
+            "reading-history",
+            "rss"
+          ],
+          "live": null,
+          "pushed_at": "2026-12-04T09:12:35Z",
+          "updated": "2026-12-04"
         },
         {
           "repo": "xExtension-ExitReaderView",
