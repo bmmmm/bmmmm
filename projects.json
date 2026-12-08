@@ -325,8 +325,8 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-07T05:24:07Z",
-          "updated": "2026-12-07"
+          "pushed_at": "2026-12-08T05:49:01Z",
+          "updated": "2026-12-08"
         },
         {
           "repo": "KeebLock",
@@ -412,6 +412,26 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
+          "repo": "xExtension-NoteDrop",
+          "name": "NoteDrop",
+          "url": "https://github.com/bmmmm/xExtension-NoteDrop",
+          "blurb": "drop notes and links on one device, copy them on another with one click.",
+          "detail": "Drop notes and links from one device and copy them on another with one click — the gap between reading on the phone and acting on the laptop, closed without a chat message to yourself.",
+          "install": null,
+          "links": [],
+          "language": "PHP",
+          "stars": 0,
+          "topics": [
+            "clipboard",
+            "freshrss",
+            "freshrss-extension",
+            "notes"
+          ],
+          "live": null,
+          "pushed_at": "2026-12-08T06:34:46Z",
+          "updated": "2026-12-08"
+        },
+        {
           "repo": "xExtension-ExitReaderView",
           "name": "ExitReaderView",
           "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
@@ -453,26 +473,6 @@
           ],
           "live": null,
           "pushed_at": "2026-12-05T22:01:54Z",
-          "updated": "2026-12-05"
-        },
-        {
-          "repo": "xExtension-NoteDrop",
-          "name": "NoteDrop",
-          "url": "https://github.com/bmmmm/xExtension-NoteDrop",
-          "blurb": "drop notes and links on one device, copy them on another with one click.",
-          "detail": "Drop notes and links from one device and copy them on another with one click — the gap between reading on the phone and acting on the laptop, closed without a chat message to yourself.",
-          "install": null,
-          "links": [],
-          "language": "PHP",
-          "stars": 0,
-          "topics": [
-            "clipboard",
-            "freshrss",
-            "freshrss-extension",
-            "notes"
-          ],
-          "live": null,
-          "pushed_at": "2026-12-05T22:01:48Z",
           "updated": "2026-12-05"
         },
         {
