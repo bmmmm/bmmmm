@@ -131,6 +131,27 @@
       "intro": "No backend, no account, no telemetry — which also means there is no server of mine to breach, subpoena or shut down.",
       "projects": [
         {
+          "repo": "db-wallet",
+          "name": "db-wallet",
+          "url": "https://github.com/bmmmm/db-wallet",
+          "blurb": "drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
+          "detail": "Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 1,
+          "topics": [
+            "bonn",
+            "hackspace",
+            "javascript",
+            "offline-first",
+            "pwa"
+          ],
+          "live": "https://bmmmm.github.io/db-wallet/",
+          "pushed_at": "2026-12-09T12:56:39Z",
+          "updated": "2026-12-09"
+        },
+        {
           "repo": "gymii",
           "name": "gymii",
           "url": "https://github.com/bmmmm/gymii",
@@ -138,7 +159,7 @@
           "detail": "Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.",
           "install": null,
           "links": [],
-          "language": null,
+          "language": "JavaScript",
           "stars": 0,
           "topics": [
             "fitness",
@@ -152,8 +173,8 @@
             "workout-tracker"
           ],
           "live": "https://bmmmm.github.io/gymii/",
-          "pushed_at": "2026-12-02T09:33:32Z",
-          "updated": "2026-12-02"
+          "pushed_at": "2026-12-09T10:50:07Z",
+          "updated": "2026-12-09"
         },
         {
           "repo": "kuvertii",
@@ -178,27 +199,6 @@
           "live": "https://bmmmm.github.io/kuvertii/",
           "pushed_at": "2026-12-01T23:44:08Z",
           "updated": "2026-12-01"
-        },
-        {
-          "repo": "db-wallet",
-          "name": "db-wallet",
-          "url": "https://github.com/bmmmm/db-wallet",
-          "blurb": "drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
-          "detail": "Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 1,
-          "topics": [
-            "bonn",
-            "hackspace",
-            "javascript",
-            "offline-first",
-            "pwa"
-          ],
-          "live": "https://bmmmm.github.io/db-wallet/",
-          "pushed_at": "2026-11-25T07:14:21Z",
-          "updated": "2026-11-25"
         },
         {
           "repo": "shieldchipiii",
@@ -325,8 +325,8 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-08T05:49:01Z",
-          "updated": "2026-12-08"
+          "pushed_at": "2026-12-09T02:56:42Z",
+          "updated": "2026-12-09"
         },
         {
           "repo": "KeebLock",
@@ -412,6 +412,30 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
+          "repo": "xExtension-ShareViaQRCode",
+          "name": "ShareViaQRCode",
+          "url": "https://github.com/bmmmm/xExtension-ShareViaQRCode",
+          "blurb": "a large QR code for the current article, so a phone can pick the link off the screen.",
+          "detail": "Shows a large QR code for the current article, so a phone can pick the link straight off the screen — no sharing service in between.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 0,
+          "topics": [
+            "freshrss",
+            "freshrss-extension",
+            "javascript",
+            "php",
+            "qr-code",
+            "rss",
+            "rss-reader",
+            "self-hosted"
+          ],
+          "live": null,
+          "pushed_at": "2026-12-08T22:02:04Z",
+          "updated": "2026-12-08"
+        },
+        {
           "repo": "xExtension-NoteDrop",
           "name": "NoteDrop",
           "url": "https://github.com/bmmmm/xExtension-NoteDrop",
@@ -428,7 +452,7 @@
             "notes"
           ],
           "live": null,
-          "pushed_at": "2026-12-08T06:34:46Z",
+          "pushed_at": "2026-12-08T22:01:54Z",
           "updated": "2026-12-08"
         },
         {
@@ -450,30 +474,6 @@
           "live": null,
           "pushed_at": "2026-12-06T22:01:40Z",
           "updated": "2026-12-06"
-        },
-        {
-          "repo": "xExtension-ShareViaQRCode",
-          "name": "ShareViaQRCode",
-          "url": "https://github.com/bmmmm/xExtension-ShareViaQRCode",
-          "blurb": "a large QR code for the current article, so a phone can pick the link off the screen.",
-          "detail": "Shows a large QR code for the current article, so a phone can pick the link straight off the screen — no sharing service in between.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 0,
-          "topics": [
-            "freshrss",
-            "freshrss-extension",
-            "javascript",
-            "php",
-            "qr-code",
-            "rss",
-            "rss-reader",
-            "self-hosted"
-          ],
-          "live": null,
-          "pushed_at": "2026-12-05T22:01:54Z",
-          "updated": "2026-12-05"
         },
         {
           "repo": "xExtension-ClickHistory",
