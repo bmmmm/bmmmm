@@ -325,8 +325,8 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-09T02:56:42Z",
-          "updated": "2026-12-09"
+          "pushed_at": "2026-12-10T07:08:48Z",
+          "updated": "2026-12-10"
         },
         {
           "repo": "KeebLock",
@@ -412,6 +412,26 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
+          "repo": "xExtension-ExitReaderView",
+          "name": "ExitReaderView",
+          "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
+          "blurb": "a floating button to leave the reading view in one click.",
+          "detail": "Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 1,
+          "topics": [
+            "freshrss",
+            "freshrss-extension",
+            "php",
+            "rss-reader"
+          ],
+          "live": null,
+          "pushed_at": "2026-12-09T22:01:36Z",
+          "updated": "2026-12-09"
+        },
+        {
           "repo": "xExtension-ShareViaQRCode",
           "name": "ShareViaQRCode",
           "url": "https://github.com/bmmmm/xExtension-ShareViaQRCode",
@@ -454,26 +474,6 @@
           "live": null,
           "pushed_at": "2026-12-08T22:01:54Z",
           "updated": "2026-12-08"
-        },
-        {
-          "repo": "xExtension-ExitReaderView",
-          "name": "ExitReaderView",
-          "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
-          "blurb": "a floating button to leave the reading view in one click.",
-          "detail": "Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 1,
-          "topics": [
-            "freshrss",
-            "freshrss-extension",
-            "php",
-            "rss-reader"
-          ],
-          "live": null,
-          "pushed_at": "2026-12-06T22:01:40Z",
-          "updated": "2026-12-06"
         },
         {
           "repo": "xExtension-ClickHistory",
