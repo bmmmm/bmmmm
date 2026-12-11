@@ -325,8 +325,8 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-10T07:08:48Z",
-          "updated": "2026-12-10"
+          "pushed_at": "2026-12-11T08:42:42Z",
+          "updated": "2026-12-11"
         },
         {
           "repo": "KeebLock",
@@ -412,24 +412,25 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
-          "repo": "xExtension-ExitReaderView",
-          "name": "ExitReaderView",
-          "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
-          "blurb": "a floating button to leave the reading view in one click.",
-          "detail": "Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.",
+          "repo": "xExtension-ClickHistory",
+          "name": "ClickHistory",
+          "url": "https://github.com/bmmmm/xExtension-ClickHistory",
+          "blurb": "keeps a history of the article links you actually opened.",
+          "detail": "Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns \"I read something about this last month\" into a searchable list.",
           "install": null,
           "links": [],
-          "language": "JavaScript",
+          "language": "PHP",
           "stars": 1,
           "topics": [
             "freshrss",
             "freshrss-extension",
             "php",
-            "rss-reader"
+            "reading-history",
+            "rss"
           ],
           "live": null,
-          "pushed_at": "2026-12-09T22:01:36Z",
-          "updated": "2026-12-09"
+          "pushed_at": "2026-12-11T09:09:59Z",
+          "updated": "2026-12-11"
         },
         {
           "repo": "xExtension-ShareViaQRCode",
@@ -452,8 +453,8 @@
             "self-hosted"
           ],
           "live": null,
-          "pushed_at": "2026-12-08T22:02:04Z",
-          "updated": "2026-12-08"
+          "pushed_at": "2026-12-10T22:04:06Z",
+          "updated": "2026-12-10"
         },
         {
           "repo": "xExtension-NoteDrop",
@@ -472,29 +473,28 @@
             "notes"
           ],
           "live": null,
-          "pushed_at": "2026-12-08T22:01:54Z",
-          "updated": "2026-12-08"
+          "pushed_at": "2026-12-10T22:04:00Z",
+          "updated": "2026-12-10"
         },
         {
-          "repo": "xExtension-ClickHistory",
-          "name": "ClickHistory",
-          "url": "https://github.com/bmmmm/xExtension-ClickHistory",
-          "blurb": "keeps a history of the article links you actually opened.",
-          "detail": "Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns \"I read something about this last month\" into a searchable list.",
+          "repo": "xExtension-ExitReaderView",
+          "name": "ExitReaderView",
+          "url": "https://github.com/bmmmm/xExtension-ExitReaderView",
+          "blurb": "a floating button to leave the reading view in one click.",
+          "detail": "Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.",
           "install": null,
           "links": [],
-          "language": "PHP",
+          "language": "JavaScript",
           "stars": 1,
           "topics": [
             "freshrss",
             "freshrss-extension",
             "php",
-            "reading-history",
-            "rss"
+            "rss-reader"
           ],
           "live": null,
-          "pushed_at": "2026-12-04T09:12:35Z",
-          "updated": "2026-12-04"
+          "pushed_at": "2026-12-09T22:01:36Z",
+          "updated": "2026-12-09"
         }
       ]
     }
