@@ -21,37 +21,6 @@
       "intro": "The common thread: a claim is not a result. Every one of these exists because something was asserted — a release note, a cost estimate, a changelog — and nothing was checking it.",
       "projects": [
         {
-          "repo": "comparereleaseii",
-          "name": "comparereleaseii",
-          "url": "https://github.com/bmmmm/comparereleaseii",
-          "blurb": "fact-check release notes against the diff that shipped — GitHub, Forgejo, GitLab or any git clone.",
-          "detail": "Fact-checks release notes against the diff that shipped. Works on GitHub, Forgejo, GitLab or any local git clone. Answers the question you have before an upgrade: does the changelog describe what changed, and what did it leave out?",
-          "install": null,
-          "links": [
-            {
-              "label": "gh extension",
-              "url": "https://github.com/bmmmm/gh-comparereleaseii"
-            }
-          ],
-          "language": "TypeScript",
-          "stars": 0,
-          "topics": [
-            "changelog",
-            "cli",
-            "fact-checking",
-            "forgejo",
-            "gitea",
-            "gitlab",
-            "llm",
-            "release-notes",
-            "supply-chain-security",
-            "verification"
-          ],
-          "live": "https://bmmmm.github.io/comparereleaseii/demo/",
-          "pushed_at": "2026-12-14T22:11:56Z",
-          "updated": "2026-12-14"
-        },
-        {
           "repo": "claudii",
           "name": "claudii",
           "url": "https://github.com/bmmmm/claudii",
@@ -84,8 +53,39 @@
             "zsh-plugin"
           ],
           "live": "https://bmmmm.github.io/claudii/",
-          "pushed_at": "2026-11-25T18:52:05Z",
-          "updated": "2026-11-25"
+          "pushed_at": "2026-12-16T23:02:52Z",
+          "updated": "2026-12-16"
+        },
+        {
+          "repo": "comparereleaseii",
+          "name": "comparereleaseii",
+          "url": "https://github.com/bmmmm/comparereleaseii",
+          "blurb": "fact-check release notes against the diff that shipped — GitHub, Forgejo, GitLab or any git clone.",
+          "detail": "Fact-checks release notes against the diff that shipped. Works on GitHub, Forgejo, GitLab or any local git clone. Answers the question you have before an upgrade: does the changelog describe what changed, and what did it leave out?",
+          "install": null,
+          "links": [
+            {
+              "label": "gh extension",
+              "url": "https://github.com/bmmmm/gh-comparereleaseii"
+            }
+          ],
+          "language": "TypeScript",
+          "stars": 0,
+          "topics": [
+            "changelog",
+            "cli",
+            "fact-checking",
+            "forgejo",
+            "gitea",
+            "gitlab",
+            "llm",
+            "release-notes",
+            "supply-chain-security",
+            "verification"
+          ],
+          "live": "https://bmmmm.github.io/comparereleaseii/demo/",
+          "pushed_at": "2026-12-16T23:01:48Z",
+          "updated": "2026-12-16"
         }
       ]
     },
@@ -131,25 +131,28 @@
       "intro": "No backend, no account, no telemetry — which also means there is no server of mine to breach, subpoena or shut down.",
       "projects": [
         {
-          "repo": "db-wallet",
-          "name": "db-wallet",
-          "url": "https://github.com/bmmmm/db-wallet",
-          "blurb": "drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
-          "detail": "Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
+          "repo": "kuvertii",
+          "name": "kuvertii",
+          "url": "https://github.com/bmmmm/kuvertii",
+          "blurb": "read what an email header says about you — who it was really addressed to, where the unsubscribe link leads.",
+          "detail": "Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.",
           "install": null,
           "links": [],
           "language": "JavaScript",
-          "stars": 1,
+          "stars": 0,
           "topics": [
-            "bonn",
-            "hackspace",
-            "javascript",
-            "offline-first",
-            "pwa"
+            "client-side",
+            "email",
+            "email-header",
+            "email-security",
+            "phishing",
+            "privacy",
+            "spam",
+            "static-site"
           ],
-          "live": "https://bmmmm.github.io/db-wallet/",
-          "pushed_at": "2026-12-09T12:56:39Z",
-          "updated": "2026-12-09"
+          "live": "https://bmmmm.github.io/kuvertii/",
+          "pushed_at": "2026-12-16T23:02:36Z",
+          "updated": "2026-12-16"
         },
         {
           "repo": "gymii",
@@ -173,32 +176,29 @@
             "workout-tracker"
           ],
           "live": "https://bmmmm.github.io/gymii/",
-          "pushed_at": "2026-12-09T10:50:07Z",
-          "updated": "2026-12-09"
+          "pushed_at": "2026-12-16T23:02:18Z",
+          "updated": "2026-12-16"
         },
         {
-          "repo": "kuvertii",
-          "name": "kuvertii",
-          "url": "https://github.com/bmmmm/kuvertii",
-          "blurb": "read what an email header says about you — who it was really addressed to, where the unsubscribe link leads.",
-          "detail": "Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.",
+          "repo": "db-wallet",
+          "name": "db-wallet",
+          "url": "https://github.com/bmmmm/db-wallet",
+          "blurb": "drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
+          "detail": "Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
           "install": null,
           "links": [],
           "language": "JavaScript",
-          "stars": 0,
+          "stars": 1,
           "topics": [
-            "client-side",
-            "email",
-            "email-header",
-            "email-security",
-            "phishing",
-            "privacy",
-            "spam",
-            "static-site"
+            "bonn",
+            "hackspace",
+            "javascript",
+            "offline-first",
+            "pwa"
           ],
-          "live": "https://bmmmm.github.io/kuvertii/",
-          "pushed_at": "2026-12-01T23:44:08Z",
-          "updated": "2026-12-01"
+          "live": "https://bmmmm.github.io/db-wallet/",
+          "pushed_at": "2026-12-09T12:56:39Z",
+          "updated": "2026-12-09"
         },
         {
           "repo": "shieldchipiii",
@@ -325,7 +325,7 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-16T08:11:49Z",
+          "pushed_at": "2026-12-16T23:35:22Z",
           "updated": "2026-12-16"
         },
         {
@@ -412,6 +412,27 @@
       "intro": "Each one exists because a single step in my own reading loop was one click too many.",
       "projects": [
         {
+          "repo": "xExtension-ClickHistory",
+          "name": "ClickHistory",
+          "url": "https://github.com/bmmmm/xExtension-ClickHistory",
+          "blurb": "keeps a history of the article links you actually opened.",
+          "detail": "Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns \"I read something about this last month\" into a searchable list.",
+          "install": null,
+          "links": [],
+          "language": "PHP",
+          "stars": 1,
+          "topics": [
+            "freshrss",
+            "freshrss-extension",
+            "php",
+            "reading-history",
+            "rss"
+          ],
+          "live": null,
+          "pushed_at": "2026-12-16T22:33:36Z",
+          "updated": "2026-12-16"
+        },
+        {
           "repo": "xExtension-ShareViaQRCode",
           "name": "ShareViaQRCode",
           "url": "https://github.com/bmmmm/xExtension-ShareViaQRCode",
@@ -432,8 +453,8 @@
             "self-hosted"
           ],
           "live": null,
-          "pushed_at": "2026-12-15T22:05:56Z",
-          "updated": "2026-12-15"
+          "pushed_at": "2026-12-16T22:32:02Z",
+          "updated": "2026-12-16"
         },
         {
           "repo": "xExtension-NoteDrop",
@@ -452,29 +473,8 @@
             "notes"
           ],
           "live": null,
-          "pushed_at": "2026-12-15T22:05:34Z",
-          "updated": "2026-12-15"
-        },
-        {
-          "repo": "xExtension-ClickHistory",
-          "name": "ClickHistory",
-          "url": "https://github.com/bmmmm/xExtension-ClickHistory",
-          "blurb": "keeps a history of the article links you actually opened.",
-          "detail": "Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns \"I read something about this last month\" into a searchable list.",
-          "install": null,
-          "links": [],
-          "language": "PHP",
-          "stars": 1,
-          "topics": [
-            "freshrss",
-            "freshrss-extension",
-            "php",
-            "reading-history",
-            "rss"
-          ],
-          "live": null,
-          "pushed_at": "2026-12-11T09:09:59Z",
-          "updated": "2026-12-11"
+          "pushed_at": "2026-12-16T22:31:59Z",
+          "updated": "2026-12-16"
         },
         {
           "repo": "xExtension-ExitReaderView",
