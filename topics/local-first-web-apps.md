@@ -10,7 +10,7 @@ Newest first — this page is generated, so the order follows the code.
 
 Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.
 
-<sub>last pushed 2026-12-17</sub>
+<sub>last pushed 2026-12-18</sub>
 
 ## [kuvertii](https://github.com/bmmmm/kuvertii)
 
