@@ -12,6 +12,14 @@ Live ASCII water levels for German rivers, straight from PEGELONLINE, with an op
 
 <sub>last pushed 2026-12-21</sub>
 
+## [epcii](https://github.com/bmmmm/epcii)
+
+`Go` · [live](https://bmmmm.github.io/epcii/)
+
+EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.
+
+<sub>last pushed 2026-12-21</sub>
+
 ## [KeebLock](https://github.com/bmmmm/KeebLock)
 
 `Swift`
@@ -27,14 +35,6 @@ Locks the keyboard while you wipe it down, with animations worth watching for th
 A standalone live broadcast TV channel for your git activity, generated from git-times. Exactly as useful as it sounds, and it runs.
 
 <sub>last pushed 2026-12-02</sub>
-
-## [epcii](https://github.com/bmmmm/epcii)
-
-`Go` · [live](https://bmmmm.github.io/epcii/)
-
-EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.
-
-<sub>last pushed 2026-11-24</sub>
 
 ---
 

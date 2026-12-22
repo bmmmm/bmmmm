@@ -325,7 +325,30 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-21T05:23:45Z",
+          "pushed_at": "2026-12-21T23:50:43Z",
+          "updated": "2026-12-21"
+        },
+        {
+          "repo": "epcii",
+          "name": "epcii",
+          "url": "https://github.com/bmmmm/epcii",
+          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
+          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
+          "install": null,
+          "links": [],
+          "language": "Go",
+          "stars": 1,
+          "topics": [
+            "cli",
+            "epc-qr",
+            "girocode",
+            "golang",
+            "payments",
+            "qr-code",
+            "sepa"
+          ],
+          "live": "https://bmmmm.github.io/epcii/",
+          "pushed_at": "2026-12-21T19:24:46Z",
           "updated": "2026-12-21"
         },
         {
@@ -379,29 +402,6 @@
           "live": "https://bmmmm.github.io/git-times-live/",
           "pushed_at": "2026-12-02T09:07:04Z",
           "updated": "2026-12-02"
-        },
-        {
-          "repo": "epcii",
-          "name": "epcii",
-          "url": "https://github.com/bmmmm/epcii",
-          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
-          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
-          "install": null,
-          "links": [],
-          "language": "Go",
-          "stars": 1,
-          "topics": [
-            "cli",
-            "epc-qr",
-            "girocode",
-            "golang",
-            "payments",
-            "qr-code",
-            "sepa"
-          ],
-          "live": "https://bmmmm.github.io/epcii/",
-          "pushed_at": "2026-11-24T21:47:14Z",
-          "updated": "2026-11-24"
         }
       ]
     },
