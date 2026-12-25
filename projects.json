@@ -325,7 +325,28 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-24T00:58:31Z",
+          "pushed_at": "2026-12-24T20:40:14Z",
+          "updated": "2026-12-24"
+        },
+        {
+          "repo": "KeebLock",
+          "name": "KeebLock",
+          "url": "https://github.com/bmmmm/KeebLock",
+          "blurb": "locks the keyboard while you clean it, with animations worth the thirty seconds.",
+          "detail": "Locks the keyboard while you wipe it down, with animations worth watching for the thirty seconds it takes.",
+          "install": null,
+          "links": [],
+          "language": "Swift",
+          "stars": 0,
+          "topics": [
+            "keyboard",
+            "mac-app",
+            "macos",
+            "swift",
+            "swiftui"
+          ],
+          "live": null,
+          "pushed_at": "2026-12-24T17:42:55Z",
           "updated": "2026-12-24"
         },
         {
@@ -350,27 +371,6 @@
           "live": "https://bmmmm.github.io/epcii/",
           "pushed_at": "2026-12-22T22:30:30Z",
           "updated": "2026-12-22"
-        },
-        {
-          "repo": "KeebLock",
-          "name": "KeebLock",
-          "url": "https://github.com/bmmmm/KeebLock",
-          "blurb": "locks the keyboard while you clean it, with animations worth the thirty seconds.",
-          "detail": "Locks the keyboard while you wipe it down, with animations worth watching for the thirty seconds it takes.",
-          "install": null,
-          "links": [],
-          "language": "Swift",
-          "stars": 0,
-          "topics": [
-            "keyboard",
-            "mac-app",
-            "macos",
-            "swift",
-            "swiftui"
-          ],
-          "live": null,
-          "pushed_at": "2026-12-02T09:12:52Z",
-          "updated": "2026-12-02"
         },
         {
           "repo": "git-times-live",
@@ -429,8 +429,8 @@
             "rss"
           ],
           "live": null,
-          "pushed_at": "2026-12-16T22:33:36Z",
-          "updated": "2026-12-16"
+          "pushed_at": "2026-12-25T09:09:04Z",
+          "updated": "2026-12-25"
         },
         {
           "repo": "xExtension-ShareViaQRCode",

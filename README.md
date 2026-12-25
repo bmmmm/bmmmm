@@ -42,8 +42,8 @@ Small, sharp tools that do one thing and can prove they did it. Most are a singl
 <summary><strong>Terminal &amp; macOS</strong> — things that live in a shell, or in the menu bar next to it · 4 projects</summary>
 
 - **[pegel-visual](https://github.com/bmmmm/pegel-visual)** — live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver. · `JavaScript` · [live](https://bmmmm.github.io/pegel-visual/)
-- **[epcii](https://github.com/bmmmm/epcii)** — EPC QR code (GiroCode) generator — one static binary with its own QR encoder core. · `Go` · [live](https://bmmmm.github.io/epcii/)
 - **[KeebLock](https://github.com/bmmmm/KeebLock)** — locks the keyboard while you clean it, with animations worth the thirty seconds. · `Swift`
+- **[epcii](https://github.com/bmmmm/epcii)** — EPC QR code (GiroCode) generator — one static binary with its own QR encoder core. · `Go` · [live](https://bmmmm.github.io/epcii/)
 - **[git-times-live](https://github.com/bmmmm/git-times-live)** — a standalone live broadcast TV channel for your git activity. · `Shell` · [live](https://bmmmm.github.io/git-times-live/)
 
 <sub>More on each — <a href="https://github.com/bmmmm/bmmmm/blob/main/topics/terminal-and-macos.md">Terminal &amp; macOS in detail →</a></sub>
