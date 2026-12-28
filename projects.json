@@ -131,6 +131,28 @@
       "intro": "No backend, no account, no telemetry — which also means there is no server of mine to breach, subpoena or shut down.",
       "projects": [
         {
+          "repo": "musiclinkii",
+          "name": "musiclinkii",
+          "url": "https://github.com/bmmmm/musiclinkii",
+          "blurb": "turn one music link into links for every streaming platform.",
+          "detail": "Turn one music link into links for every streaming platform, so a recommendation stops depending on what the other person subscribes to. Fully static.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 0,
+          "topics": [
+            "github-pages",
+            "link-converter",
+            "music",
+            "songlink-alternative",
+            "static-site",
+            "streaming"
+          ],
+          "live": "https://bmmmm.github.io/musiclinkii/",
+          "pushed_at": "2026-12-27T22:08:11Z",
+          "updated": "2026-12-27"
+        },
+        {
           "repo": "db-wallet",
           "name": "db-wallet",
           "url": "https://github.com/bmmmm/db-wallet",
@@ -248,28 +270,6 @@
           "updated": "2026-11-24"
         },
         {
-          "repo": "musiclinkii",
-          "name": "musiclinkii",
-          "url": "https://github.com/bmmmm/musiclinkii",
-          "blurb": "turn one music link into links for every streaming platform.",
-          "detail": "Turn one music link into links for every streaming platform, so a recommendation stops depending on what the other person subscribes to. Fully static.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 0,
-          "topics": [
-            "github-pages",
-            "link-converter",
-            "music",
-            "songlink-alternative",
-            "static-site",
-            "streaming"
-          ],
-          "live": "https://bmmmm.github.io/musiclinkii/",
-          "pushed_at": "2026-11-24T21:49:39Z",
-          "updated": "2026-11-24"
-        },
-        {
           "repo": "app-icons-generator",
           "name": "app-icons-generator",
           "url": "https://github.com/bmmmm/app-icons-generator",
@@ -305,29 +305,6 @@
       "intro": "Mostly single static binaries or a few hundred lines of shell — installable, removable, and readable in one sitting.",
       "projects": [
         {
-          "repo": "epcii",
-          "name": "epcii",
-          "url": "https://github.com/bmmmm/epcii",
-          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
-          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
-          "install": null,
-          "links": [],
-          "language": "Go",
-          "stars": 1,
-          "topics": [
-            "cli",
-            "epc-qr",
-            "girocode",
-            "golang",
-            "payments",
-            "qr-code",
-            "sepa"
-          ],
-          "live": "https://bmmmm.github.io/epcii/",
-          "pushed_at": "2026-12-26T23:24:10Z",
-          "updated": "2026-12-26"
-        },
-        {
           "repo": "pegel-visual",
           "name": "pegel-visual",
           "url": "https://github.com/bmmmm/pegel-visual",
@@ -348,7 +325,30 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-26T23:23:59Z",
+          "pushed_at": "2026-12-28T05:24:03Z",
+          "updated": "2026-12-28"
+        },
+        {
+          "repo": "epcii",
+          "name": "epcii",
+          "url": "https://github.com/bmmmm/epcii",
+          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
+          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
+          "install": null,
+          "links": [],
+          "language": "Go",
+          "stars": 1,
+          "topics": [
+            "cli",
+            "epc-qr",
+            "girocode",
+            "golang",
+            "payments",
+            "qr-code",
+            "sepa"
+          ],
+          "live": "https://bmmmm.github.io/epcii/",
+          "pushed_at": "2026-12-26T23:24:10Z",
           "updated": "2026-12-26"
         },
         {
