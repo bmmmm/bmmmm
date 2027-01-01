@@ -131,6 +131,31 @@
       "intro": "No backend, no account, no telemetry — which also means there is no server of mine to breach, subpoena or shut down.",
       "projects": [
         {
+          "repo": "gymii",
+          "name": "gymii",
+          "url": "https://github.com/bmmmm/gymii",
+          "blurb": "floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.",
+          "detail": "Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 0,
+          "topics": [
+            "fitness",
+            "gym",
+            "localstorage",
+            "no-build",
+            "offline-first",
+            "pwa",
+            "static-site",
+            "vanilla-js",
+            "workout-tracker"
+          ],
+          "live": "https://bmmmm.github.io/gymii/",
+          "pushed_at": "2027-01-01T03:48:48Z",
+          "updated": "2027-01-01"
+        },
+        {
           "repo": "musiclinkii",
           "name": "musiclinkii",
           "url": "https://github.com/bmmmm/musiclinkii",
@@ -171,31 +196,6 @@
           ],
           "live": "https://bmmmm.github.io/db-wallet/",
           "pushed_at": "2026-12-26T23:24:23Z",
-          "updated": "2026-12-26"
-        },
-        {
-          "repo": "gymii",
-          "name": "gymii",
-          "url": "https://github.com/bmmmm/gymii",
-          "blurb": "floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.",
-          "detail": "Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 0,
-          "topics": [
-            "fitness",
-            "gym",
-            "localstorage",
-            "no-build",
-            "offline-first",
-            "pwa",
-            "static-site",
-            "vanilla-js",
-            "workout-tracker"
-          ],
-          "live": "https://bmmmm.github.io/gymii/",
-          "pushed_at": "2026-12-26T23:23:58Z",
           "updated": "2026-12-26"
         },
         {
@@ -305,6 +305,29 @@
       "intro": "Mostly single static binaries or a few hundred lines of shell — installable, removable, and readable in one sitting.",
       "projects": [
         {
+          "repo": "epcii",
+          "name": "epcii",
+          "url": "https://github.com/bmmmm/epcii",
+          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
+          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
+          "install": null,
+          "links": [],
+          "language": "Go",
+          "stars": 1,
+          "topics": [
+            "cli",
+            "epc-qr",
+            "girocode",
+            "golang",
+            "payments",
+            "qr-code",
+            "sepa"
+          ],
+          "live": "https://bmmmm.github.io/epcii/",
+          "pushed_at": "2027-01-01T00:10:58Z",
+          "updated": "2027-01-01"
+        },
+        {
           "repo": "pegel-visual",
           "name": "pegel-visual",
           "url": "https://github.com/bmmmm/pegel-visual",
@@ -325,31 +348,8 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-30T21:25:44Z",
-          "updated": "2026-12-30"
-        },
-        {
-          "repo": "epcii",
-          "name": "epcii",
-          "url": "https://github.com/bmmmm/epcii",
-          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
-          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
-          "install": null,
-          "links": [],
-          "language": "Go",
-          "stars": 1,
-          "topics": [
-            "cli",
-            "epc-qr",
-            "girocode",
-            "golang",
-            "payments",
-            "qr-code",
-            "sepa"
-          ],
-          "live": "https://bmmmm.github.io/epcii/",
-          "pushed_at": "2026-12-26T23:24:10Z",
-          "updated": "2026-12-26"
+          "pushed_at": "2026-12-31T21:24:27Z",
+          "updated": "2026-12-31"
         },
         {
           "repo": "KeebLock",
