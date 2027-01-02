@@ -4,11 +4,19 @@ Static pages that keep your data in your own browser. No backend, no account, no
 
 Newest first — this page is generated, so the order follows the code.
 
-## [gymii](https://github.com/bmmmm/gymii)
+## [db-wallet](https://github.com/bmmmm/db-wallet)
 
-`JavaScript` · [live](https://bmmmm.github.io/gymii/)
+`JavaScript` · [live](https://bmmmm.github.io/db-wallet/)
 
-Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.
+Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.
+
+<sub>last pushed 2027-01-01</sub>
+
+## [kuvertii](https://github.com/bmmmm/kuvertii)
+
+`JavaScript` · [live](https://bmmmm.github.io/kuvertii/)
+
+Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.
 
 <sub>last pushed 2027-01-01</sub>
 
@@ -18,23 +26,15 @@ Floor-plan your gym, then log sets against numbered machines instead of guessing
 
 Turn one music link into links for every streaming platform, so a recommendation stops depending on what the other person subscribes to. Fully static.
 
-<sub>last pushed 2026-12-27</sub>
+<sub>last pushed 2027-01-01</sub>
 
-## [db-wallet](https://github.com/bmmmm/db-wallet)
+## [gymii](https://github.com/bmmmm/gymii)
 
-`JavaScript` · [live](https://bmmmm.github.io/db-wallet/)
+`JavaScript` · [live](https://bmmmm.github.io/gymii/)
 
-Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.
+Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.
 
-<sub>last pushed 2026-12-26</sub>
-
-## [kuvertii](https://github.com/bmmmm/kuvertii)
-
-`JavaScript` · [live](https://bmmmm.github.io/kuvertii/)
-
-Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.
-
-<sub>last pushed 2026-12-16</sub>
+<sub>last pushed 2027-01-01</sub>
 
 ## [shieldchipiii](https://github.com/bmmmm/shieldchipiii)
 

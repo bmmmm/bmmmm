@@ -48,8 +48,8 @@
             "verification"
           ],
           "live": "https://bmmmm.github.io/comparereleaseii/demo/",
-          "pushed_at": "2026-12-26T22:02:24Z",
-          "updated": "2026-12-26"
+          "pushed_at": "2027-01-01T17:17:59Z",
+          "updated": "2027-01-01"
         },
         {
           "repo": "claudii",
@@ -131,6 +131,73 @@
       "intro": "No backend, no account, no telemetry — which also means there is no server of mine to breach, subpoena or shut down.",
       "projects": [
         {
+          "repo": "db-wallet",
+          "name": "db-wallet",
+          "url": "https://github.com/bmmmm/db-wallet",
+          "blurb": "drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
+          "detail": "Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 1,
+          "topics": [
+            "bonn",
+            "hackspace",
+            "javascript",
+            "offline-first",
+            "pwa"
+          ],
+          "live": "https://bmmmm.github.io/db-wallet/",
+          "pushed_at": "2027-01-01T21:57:31Z",
+          "updated": "2027-01-01"
+        },
+        {
+          "repo": "kuvertii",
+          "name": "kuvertii",
+          "url": "https://github.com/bmmmm/kuvertii",
+          "blurb": "read what an email header says about you — who it was really addressed to, where the unsubscribe link leads.",
+          "detail": "Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 0,
+          "topics": [
+            "client-side",
+            "email",
+            "email-header",
+            "email-security",
+            "phishing",
+            "privacy",
+            "spam",
+            "static-site"
+          ],
+          "live": "https://bmmmm.github.io/kuvertii/",
+          "pushed_at": "2027-01-01T16:02:42Z",
+          "updated": "2027-01-01"
+        },
+        {
+          "repo": "musiclinkii",
+          "name": "musiclinkii",
+          "url": "https://github.com/bmmmm/musiclinkii",
+          "blurb": "turn one music link into links for every streaming platform.",
+          "detail": "Turn one music link into links for every streaming platform, so a recommendation stops depending on what the other person subscribes to. Fully static.",
+          "install": null,
+          "links": [],
+          "language": "JavaScript",
+          "stars": 0,
+          "topics": [
+            "github-pages",
+            "link-converter",
+            "music",
+            "songlink-alternative",
+            "static-site",
+            "streaming"
+          ],
+          "live": "https://bmmmm.github.io/musiclinkii/",
+          "pushed_at": "2027-01-01T11:52:20Z",
+          "updated": "2027-01-01"
+        },
+        {
           "repo": "gymii",
           "name": "gymii",
           "url": "https://github.com/bmmmm/gymii",
@@ -154,73 +221,6 @@
           "live": "https://bmmmm.github.io/gymii/",
           "pushed_at": "2027-01-01T03:48:48Z",
           "updated": "2027-01-01"
-        },
-        {
-          "repo": "musiclinkii",
-          "name": "musiclinkii",
-          "url": "https://github.com/bmmmm/musiclinkii",
-          "blurb": "turn one music link into links for every streaming platform.",
-          "detail": "Turn one music link into links for every streaming platform, so a recommendation stops depending on what the other person subscribes to. Fully static.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 0,
-          "topics": [
-            "github-pages",
-            "link-converter",
-            "music",
-            "songlink-alternative",
-            "static-site",
-            "streaming"
-          ],
-          "live": "https://bmmmm.github.io/musiclinkii/",
-          "pushed_at": "2026-12-27T22:08:11Z",
-          "updated": "2026-12-27"
-        },
-        {
-          "repo": "db-wallet",
-          "name": "db-wallet",
-          "url": "https://github.com/bmmmm/db-wallet",
-          "blurb": "drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
-          "detail": "Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 1,
-          "topics": [
-            "bonn",
-            "hackspace",
-            "javascript",
-            "offline-first",
-            "pwa"
-          ],
-          "live": "https://bmmmm.github.io/db-wallet/",
-          "pushed_at": "2026-12-26T23:24:23Z",
-          "updated": "2026-12-26"
-        },
-        {
-          "repo": "kuvertii",
-          "name": "kuvertii",
-          "url": "https://github.com/bmmmm/kuvertii",
-          "blurb": "read what an email header says about you — who it was really addressed to, where the unsubscribe link leads.",
-          "detail": "Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.",
-          "install": null,
-          "links": [],
-          "language": "JavaScript",
-          "stars": 0,
-          "topics": [
-            "client-side",
-            "email",
-            "email-header",
-            "email-security",
-            "phishing",
-            "privacy",
-            "spam",
-            "static-site"
-          ],
-          "live": "https://bmmmm.github.io/kuvertii/",
-          "pushed_at": "2026-12-16T23:02:36Z",
-          "updated": "2026-12-16"
         },
         {
           "repo": "shieldchipiii",
@@ -305,29 +305,6 @@
       "intro": "Mostly single static binaries or a few hundred lines of shell — installable, removable, and readable in one sitting.",
       "projects": [
         {
-          "repo": "epcii",
-          "name": "epcii",
-          "url": "https://github.com/bmmmm/epcii",
-          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
-          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
-          "install": null,
-          "links": [],
-          "language": "Go",
-          "stars": 1,
-          "topics": [
-            "cli",
-            "epc-qr",
-            "girocode",
-            "golang",
-            "payments",
-            "qr-code",
-            "sepa"
-          ],
-          "live": "https://bmmmm.github.io/epcii/",
-          "pushed_at": "2027-01-01T00:10:58Z",
-          "updated": "2027-01-01"
-        },
-        {
           "repo": "pegel-visual",
           "name": "pegel-visual",
           "url": "https://github.com/bmmmm/pegel-visual",
@@ -348,8 +325,31 @@
             "water-level"
           ],
           "live": "https://bmmmm.github.io/pegel-visual/",
-          "pushed_at": "2026-12-31T21:24:27Z",
-          "updated": "2026-12-31"
+          "pushed_at": "2027-01-02T05:03:14Z",
+          "updated": "2027-01-02"
+        },
+        {
+          "repo": "epcii",
+          "name": "epcii",
+          "url": "https://github.com/bmmmm/epcii",
+          "blurb": "EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.",
+          "detail": "EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.",
+          "install": null,
+          "links": [],
+          "language": "Go",
+          "stars": 1,
+          "topics": [
+            "cli",
+            "epc-qr",
+            "girocode",
+            "golang",
+            "payments",
+            "qr-code",
+            "sepa"
+          ],
+          "live": "https://bmmmm.github.io/epcii/",
+          "pushed_at": "2027-01-02T04:56:11Z",
+          "updated": "2027-01-02"
         },
         {
           "repo": "KeebLock",
@@ -369,8 +369,8 @@
             "swiftui"
           ],
           "live": null,
-          "pushed_at": "2026-12-26T22:07:20Z",
-          "updated": "2026-12-26"
+          "pushed_at": "2027-01-01T22:40:30Z",
+          "updated": "2027-01-01"
         },
         {
           "repo": "git-times-live",
